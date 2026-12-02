@@ -13,7 +13,7 @@ Routes, groups, gestures, back handling, state restoration and a responsive perm
 ![PHP 8.5](https://img.shields.io/badge/php-8.5-777bb4)
 [![License](https://img.shields.io/github/license/push-in/pam-native-drawer?color=1f6feb)](LICENSE)
 
-[Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-drawer/issues)
+[Documentation](https://pamphp.com/native/plugin-catalog/) · [Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-drawer/issues)
 
 </div>
 
@@ -27,7 +27,7 @@ pam composer require pushinbr/pam-native-drawer
 pam doctor --fix
 ```
 
-Composer and the PAM launcher discover `pam-native.plugin.json`, register the PHP provider and compile the native sources; there is no manual module installation. Rebuild the native host after adding the package. New to PAM? Create a project with `pam init my-app --template native` (see the [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)).
+Composer and the PAM launcher discover `pam-native.plugin.json`, register the PHP provider and compile the native sources; there is no manual module installation. Rebuild the native host after adding the package. New to PAM? Create a project with `pam init my-app --template native` (see the [PAM Native overview](https://pamphp.com/native/overview/)).
 
 <a id="quick-example"></a>
 ## <picture><img src=".github/assets/icons/code.svg" width="22" height="22" alt=""></picture> Quick example
@@ -88,8 +88,8 @@ Emulator validation must cover light/dark theme, keyboard and safe areas, reduce
 ## <picture><img src=".github/assets/icons/book.svg" width="22" height="22" alt=""></picture> Docs
 
 - [Validation report (RELATORIO.md, Portuguese)](RELATORIO.md)
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
-- [PAM introduction](https://push-in.github.io/pam-docs/introduction/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
+- [PAM introduction](https://pamphp.com/introduction/)
 - [Report an issue](https://github.com/push-in/pam-native-drawer/issues)
 
 <a id="pam-ecosystem"></a>
@@ -106,6 +106,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-drawer/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-drawer/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache License 2.0</a> · Made in Brazil by Pushin</sub></p>
