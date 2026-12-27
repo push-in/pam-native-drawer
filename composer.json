@@ -23,5 +23,8 @@
     },
     "scripts": {
         "test": "php tests/run.php"
+    },
+    "require-dev": {
+        "pushinbr/pam-native-plugin-kit": "^0.6"
     }
 }
